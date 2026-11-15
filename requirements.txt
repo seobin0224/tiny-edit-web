@@ -1,0 +1,8 @@
+# Vercel 배포용 의존성 (torch 없이 onnxruntime 으로 CPU 추론)
+# Vercel Hobby 는 함수 용량이 500MB 로 제한되는데 torch 를 넣으면 약 950MB 가 되어 배포가 안 된다.
+onnxruntime
+numpy
+pillow
+flask
+scipy                          # 편집 영역 박스 계산 (없으면 박스 1개로 대체)
+huggingface_hub                # TEG_HF_REPO 로 model.onnx 를 받을 때 사용
